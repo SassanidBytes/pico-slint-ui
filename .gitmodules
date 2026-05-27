@@ -1,0 +1,6 @@
+[submodule "pico-sdk"]
+	path = pico-sdk
+	url = https://github.com/raspberrypi/pico-sdk.git
+[submodule "slint"]
+	path = slint
+	url = https://github.com/slint-ui/slint.git
